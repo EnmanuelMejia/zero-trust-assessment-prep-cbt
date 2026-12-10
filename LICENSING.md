@@ -21,7 +21,7 @@ wins over both grants.
 
 ## Code — MIT
 
-The source code in this repository is licensed under the **MIT License**
+The following source code in this repository is licensed under the **MIT License**
 (see [`LICENSE`](LICENSE)):
 
 - the CBT engine JavaScript and CSS (`engine/*.js`, `engine/*.css`),
@@ -33,7 +33,7 @@ except anything excluded below.
 
 ## Educational content — CC BY 4.0
 
-The original learning content in this repository is licensed under the
+The following original learning content in this repository is licensed under the
 **Creative Commons Attribution 4.0 International** license (see
 [`LICENSE-CONTENT`](LICENSE-CONTENT)):
 
